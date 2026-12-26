@@ -1,0 +1,8 @@
+{
+  "name": "hvnn-proof-kit",
+  "description": "Kiểm chứng bằng lệnh thật, người soát độc lập và rà soát bài học cho C#, React, Angular",
+  "author": { "name": "HVNN" },
+  "repository": "https://github.com/HVNN/hvnn-proof-kit",
+  "license": "MIT",
+  "keywords": ["verification", "review", "csharp", "react", "angular"]
+}

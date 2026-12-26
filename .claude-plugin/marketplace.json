@@ -1,0 +1,12 @@
+{
+  "name": "hvnn",
+  "description": "Plugin Claude Code cá nhân của HVNN",
+  "owner": { "name": "HVNN" },
+  "plugins": [
+    {
+      "name": "hvnn-proof-kit",
+      "source": "./plugins/hvnn-proof-kit",
+      "description": "Kiểm chứng bằng lệnh thật, người soát độc lập và rà soát bài học cho C#, React, Angular"
+    }
+  ]
+}

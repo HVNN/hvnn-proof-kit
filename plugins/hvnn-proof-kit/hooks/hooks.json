@@ -1,0 +1,30 @@
+{
+  "description": "Tự chạy lệnh kiểm đã khai trong .claude/verify.json trước khi Claude kết thúc lượt. Dự án không có file này thì hook không làm gì.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/verify-gate.mjs"],
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/verify-gate.mjs"],
+            "timeout": 900,
+            "statusMessage": "hvnn-proof-kit: đang chạy lệnh kiểm của dự án"
+          }
+        ]
+      }
+    ]
+  }
+}
